@@ -78,8 +78,7 @@
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 
     <script>
-        // Pregătim datele pentru grafic din Model.PriceBuckets
-        // Serializăm datele C# în JSON pentru a fi înțelese de JavaScript
+        
         const labels = @Html.Raw(JsonSerializer.Serialize(Model.PriceBuckets.Select(b => b.Label)));
         const dataValues = @Html.Raw(JsonSerializer.Serialize(Model.PriceBuckets.Select(b => b.Count)));
 
